@@ -8,6 +8,6 @@
   </b>
 </p>
 
-I work as a Software Engineer at Figma working on Figma Sites, and previously on FigJam!
+I work as a Software Engineer at Figma working on Design Systems, and previously on FigJam and Figma Sites!
 
 I love building helpful, delightful, and useful software with a high level of craft and detail.
